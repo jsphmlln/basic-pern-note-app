@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family:  sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 50px 100px;
+  background-color: lightgray;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+#notes {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 20vw 20vw 20vw 20vw;
+  grid-auto-rows: 20vh;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.noteContainer {
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  box-shadow: 0 3px 5px rgba(0,0,0,.2);
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(214, 214, 214);
+  color: rgb(68, 68, 68);
+}
+
+.noteContainer > .title, .content {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.noteContainer > input {
+  background-color: rgba(0,0,0,0);
+  border: 0;
+}
+
+#inputContainer{
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  box-shadow: 0 3px 5px rgba(0,0,0,.2);
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(214, 214, 214);
+  color: rgb(68, 68, 68);
+}
+
+#inputContainer > input, #editForm > input {
+  background-color: rgba(0,0,0,0);
+  border: 0;
+  margin: 5px;
+  font-size: 16px;
+}
+
+#inputContainer > input:focus, #editForm > input:focus {
+  outline: 0;
+  border: 0;
+}
+
+#inputContainer > input:first-child, #editForm > input:first-child{
+  font-weight: bold;
+}
+
+#editForm {
+  margin: 0;
+  padding: 0;
+}
+
+#editForm > input {
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+}
+
+
+
+#mainForm > button {
+  border: 0;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: gray;
+  margin-top: 15px;
+  color: whitesmoke;
+  font-weight: 600;
+}
+
+#mainForm {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#editForm {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.noteContainer > button, #editForm > button {
+  background-color: gray;
+  color: whitesmoke;
+  border: 0;
+  margin-top: 5px;
+  padding: 3px;
+  border-radius: 15px;
+}
+
+
+button:hover {
+  scale: 98%;
+}
